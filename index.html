@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Resume - Kartik Rathi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#top">Kartik Rathi</a>
+      <ul class="nav-links">
+        <li><a href="#about-me">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="hero-content">
+      <h1>Kartik Rathi</h1>
+      <p class="subtitle">Aspiring Business Student</p>
+      <a class="btn" href="#contact">Hire Me</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about-me" class="box">
+      <h2>About Me</h2>
+      <p>
+        I am an ambitious and motivated BBA student passionate about business analytics,
+        marketing, and entrepreneurship. I love turning data into decisions and building
+        user-friendly experiences on the web.
+      </p>
+    </section>
+
+    <section id="education" class="box">
+      <h2>Education</h2>
+      <ul class="list">
+        <li>
+          <strong>Symbiosis Centre for Management Studies, Nagpur</strong> —
+          Bachelor of Business Administration (2023–2026)
+        </li>
+        <li>
+          <strong>Delhi Public School</strong> — Class XII, Commerce (2023)
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="box">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>Excel & Google Sheets</li>
+        <li>Power BI (Basics)</li>
+        <li>HTML & CSS</li>
+        <li>Digital Marketing</li>
+        <li>Teamwork & Leadership</li>
+        <li>Communication</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="box">
+      <h2>Projects & Achievements</h2>
+      <ul class="list">
+        <li>Website prototype for a local café (responsive, contact form, menu showcase)</li>
+        <li>Primary research: “Correlation between Physical Activity and Stress”</li>
+        <li>Participant, SCMS Nagpur Business Analytics Case Challenge 2024</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="box">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:kartikrathi.personal@gmail.com">kartikrathi.personal@gmail.com</a> <span class="note">(personal)</span></p>
+          <p><a href="mailto:kartik.rathi24@iimb.ac.in">kartik.rathi24@iimb.ac.in</a> <span class="note">(work)</span></p>
+        </div>
+        <div>
+          <h3>Phone</h3>
+          <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="thank-you">
+      <h3>Thank you for your time and consideration!</h3>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kartik Rathi</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
